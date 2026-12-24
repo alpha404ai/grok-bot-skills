@@ -12,7 +12,7 @@ Every trade idea runs through them top to bottom. Any `BLOCKED` stops the trade.
 | 4 | [funding-watch](funding-watch/SKILL.md) | Skips crowded funding |
 | 5 | [liquidation-map](liquidation-map/SKILL.md) | Keeps stops out of liquidation walls |
 | 6 | [spread-check](spread-check/SKILL.md) | Spread under 0.05% |
-| 7 | [size-calc](size-calc/SKILL.md) | Risks exactly 1% of balance |
+| 7 | [size-calc](size-calc/SKILL.md) | Caps planned loss including costs at 1% |
 | 8 | [risk-gate](risk-gate/SKILL.md) | Blocks anything under 2x reward |
 | 9 | [journal](journal/SKILL.md) | Logs every trade, blocked ones too |
 | 10 | [post-mortem](post-mortem/SKILL.md) | Turns every loss into a new rule |
