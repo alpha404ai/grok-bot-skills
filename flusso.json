@@ -1,0 +1,12 @@
+{
+  "schema": "flusso.strategy/v1",
+  "name": "Fee-aware position sizing",
+  "summary": "Check planned stop loss against a fixed risk budget, exchange quantity steps and minimum fees for linear instruments.",
+  "kind": "prompt",
+  "markets": [
+    "crypto-perpetuals"
+  ],
+  "strategyType": "directional",
+  "decision": "rules",
+  "prompt": "size-calc/SKILL.md"
+}
